@@ -37,6 +37,13 @@
 <td><a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a></td>
 <td><a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a></td>
 </tr></table>
+<h3 align="left">AI / ML Expertise:</h3>
+<p align="left">
+<img src="https://img.shields.io/badge/Machine%20Learning-0e75b6?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning" />
+<img src="https://img.shields.io/badge/Agentic%20AI-6f42c1?style=for-the-badge&logo=robotframework&logoColor=white" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/Generative%20AI-e83e8c?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" />
+</p>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ankan3579&show_icons=true&locale=en&layout=compact" alt="ankan3579" /></p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ankan3579&show_icons=true&locale=en" alt="ankan3579" /></p>
